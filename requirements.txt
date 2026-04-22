@@ -1,0 +1,6 @@
+flask
+flask-cors
+gunicorn
+playwright
+python-dotenv
+werkzeug
